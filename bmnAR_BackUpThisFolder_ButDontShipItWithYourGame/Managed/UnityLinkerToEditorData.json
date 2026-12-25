@@ -295,6 +295,7 @@
           {
             "name": "Mesh",
             "scenes": [
+              "Assets/Scenes/ARViewer.unity",
               "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
