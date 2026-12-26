@@ -9,13 +9,15 @@
 
 extern void ObjectManipulator_OnEnable_mDAA495C9AC9642A711A98764C51E3519A472C7EA (void);
 extern void ObjectManipulator_OnDisable_mFC878BD54C0DFE1D2264F55565F29EF1A2B586B1 (void);
-extern void ObjectManipulator_Start_m71561A2347970A64343ECC9405AA62C85223FC8B (void);
 extern void ObjectManipulator_Update_mFDC84F607BEB806DF8BB78B6924E4BAABA8D6B98 (void);
+extern void ObjectManipulator_Remember_mFCF9D8ECD962B4C0CC2D0FF41BB3C3F92B2EE7EF (void);
 extern void ObjectManipulator_Move_mE5BDCF6708E0CCFBCB45BC564FA7212B7EB92B54 (void);
 extern void ObjectManipulator_TryPoint_m203767CEAB20BFAE61992CB282EC0E9A4C5AF74B (void);
 extern void ObjectManipulator_RotateAndScale_m99D3AE82E2795E91CA2A7680DD00F2A2F3FB369D (void);
 extern void ObjectManipulator_IsOverUI_m777F6F8C52C1D5A235901A1A6C6932C694391D08 (void);
 extern void ObjectManipulator__ctor_m56093D9D7B1068423B526220CF72C7C735AEBE3C (void);
+extern void ObjectPlacementController_get_PlacedObject_m09B08DA1C73AA8BCB21E4B92B0FAF1F440BA2F42 (void);
+extern void ObjectPlacementController_get_IsEditing_m580A30E7F519BA9CA031A1E1D876A3B2AF005084 (void);
 extern void ObjectPlacementController_OnEnable_mCDB22476D1AD8DA2FD8872438081E4454740ECB6 (void);
 extern void ObjectPlacementController_OnDisable_m9D5658C3366AD1FFAD66E29A8208EA61032EBB10 (void);
 extern void ObjectPlacementController_Update_mBE91EF74C1B65B6BBF555D02BCE8CE31C6FC4F23 (void);
@@ -32,17 +34,19 @@ extern void MainMenuController_OpenARScene_m472D01AF8C181AD51FEB8F53B5778D570D20
 extern void MainMenuController_OpenSettings_mC5F43EBEDD1248BD8C4C804CD19B69571866253E (void);
 extern void MainMenuController_QuitApp_mAC917204896A646D62E0D7B122C823875A4302FC (void);
 extern void MainMenuController__ctor_m9727FC638FDF6BDF302E10C6351846B395013EA4 (void);
-static Il2CppMethodPointer s_methodPointers[25] = 
+static Il2CppMethodPointer s_methodPointers[27] = 
 {
 	ObjectManipulator_OnEnable_mDAA495C9AC9642A711A98764C51E3519A472C7EA,
 	ObjectManipulator_OnDisable_mFC878BD54C0DFE1D2264F55565F29EF1A2B586B1,
-	ObjectManipulator_Start_m71561A2347970A64343ECC9405AA62C85223FC8B,
 	ObjectManipulator_Update_mFDC84F607BEB806DF8BB78B6924E4BAABA8D6B98,
+	ObjectManipulator_Remember_mFCF9D8ECD962B4C0CC2D0FF41BB3C3F92B2EE7EF,
 	ObjectManipulator_Move_mE5BDCF6708E0CCFBCB45BC564FA7212B7EB92B54,
 	ObjectManipulator_TryPoint_m203767CEAB20BFAE61992CB282EC0E9A4C5AF74B,
 	ObjectManipulator_RotateAndScale_m99D3AE82E2795E91CA2A7680DD00F2A2F3FB369D,
 	ObjectManipulator_IsOverUI_m777F6F8C52C1D5A235901A1A6C6932C694391D08,
 	ObjectManipulator__ctor_m56093D9D7B1068423B526220CF72C7C735AEBE3C,
+	ObjectPlacementController_get_PlacedObject_m09B08DA1C73AA8BCB21E4B92B0FAF1F440BA2F42,
+	ObjectPlacementController_get_IsEditing_m580A30E7F519BA9CA031A1E1D876A3B2AF005084,
 	ObjectPlacementController_OnEnable_mCDB22476D1AD8DA2FD8872438081E4454740ECB6,
 	ObjectPlacementController_OnDisable_m9D5658C3366AD1FFAD66E29A8208EA61032EBB10,
 	ObjectPlacementController_Update_mBE91EF74C1B65B6BBF555D02BCE8CE31C6FC4F23,
@@ -60,17 +64,19 @@ static Il2CppMethodPointer s_methodPointers[25] =
 	MainMenuController_QuitApp_mAC917204896A646D62E0D7B122C823875A4302FC,
 	MainMenuController__ctor_m9727FC638FDF6BDF302E10C6351846B395013EA4,
 };
-static const int32_t s_InvokerIndices[25] = 
+static const int32_t s_InvokerIndices[27] = 
 {
 	16983,
 	16983,
 	16983,
-	16983,
+	12940,
 	13107,
 	20747,
 	6712,
 	9377,
 	16983,
+	16766,
+	16552,
 	16983,
 	16983,
 	16983,
@@ -92,7 +98,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	25,
+	27,
 	s_methodPointers,
 	0,
 	NULL,

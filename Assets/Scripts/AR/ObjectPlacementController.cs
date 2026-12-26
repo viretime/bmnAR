@@ -5,6 +5,7 @@ using UnityEngine.InputSystem.EnhancedTouch;
 using UnityEngine.UI;
 using UnityEngine.XR.ARFoundation;
 using UnityEngine.XR.ARSubsystems;
+using TMPro;
 
 using Touch = UnityEngine.InputSystem.EnhancedTouch.Touch;
 using TouchPhase = UnityEngine.InputSystem.TouchPhase;
@@ -21,10 +22,14 @@ public class ObjectPlacementController : MonoBehaviour
 
     [Header("UI")]
     [SerializeField] private Button confirmButton;
+    [SerializeField] private TMP_Text hintText;
 
     private List<ARRaycastHit> hits = new List<ARRaycastHit>();
     private GameObject placedObject;
     private PlacementState state = PlacementState.WaitingForTap;
+
+    public GameObject PlacedObject => placedObject;
+    public bool IsEditing => state == PlacementState.Editing;
 
     private void OnEnable()
     {
@@ -56,11 +61,14 @@ public class ObjectPlacementController : MonoBehaviour
         placedObject = Instantiate(objectPrefab, pose.position, pose.rotation);
         state = PlacementState.Editing;
         confirmButton.gameObject.SetActive(true);
+
+        hintText.text = "Один палец: перемещение. Два пальца: поворот и размер. Затем нажмите «Готово»";
     }
 
     public void ConfirmPlacement()
     {
         state = PlacementState.Locked;
         confirmButton.gameObject.SetActive(false);
+        hintText.text = "Детектор установлен!";
     }
 }
